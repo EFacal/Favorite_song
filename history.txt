@@ -1,0 +1,706 @@
+commit c471cdeeef00ce849afdf62f4faad09afff29138
+Author: Eduardo <efacal@amazon.com>
+Date:   Mon Oct 20 15:57:33 2025 +0200
+
+    Remove duplicate chorus files and update song.txt
+
+diff --git a/song.txt b/song.txt
+index e662e85..97d0192 100644
+--- a/song.txt
++++ b/song.txt
+@@ -4,10 +4,10 @@ chorus-1.txt
+ 
+ verse-2.txt
+ 
+-chorus-2.txt
++chorus-1.txt
+ 
+ verse-3.txt
+ 
+-chorus-3.txt
++chorus-1.txt
+ 
+-chorus-4.txt
+\ No newline at end of file
++chorus-1.txt
+\ No newline at end of file
+
+commit 79c1b2381a68070807696a7ffc78a9755ef0f947
+Author: Eduardo <efacal@amazon.com>
+Date:   Mon Oct 20 15:36:18 2025 +0200
+
+    Separate Chorus 4
+
+diff --git a/song.txt b/song.txt
+index 7e9d01d..e662e85 100644
+--- a/song.txt
++++ b/song.txt
+@@ -10,12 +10,4 @@ verse-3.txt
+ 
+ chorus-3.txt
+ 
+-[Chorus 4]
+-So lemme show you something new
+-I need
+-A little revolution
+-This could be
+-Yeah, like a revelation
+-Make you see
+-That a change is overdue
+-Let me show you something new
+\ No newline at end of file
++chorus-4.txt
+\ No newline at end of file
+
+commit c293be76a02325c0d8f5e5084024624200528c60
+Author: Eduardo <efacal@amazon.com>
+Date:   Mon Oct 20 15:34:56 2025 +0200
+
+    Separate Chorus 3
+
+diff --git a/song.txt b/song.txt
+index 28b4a5b..7e9d01d 100644
+--- a/song.txt
++++ b/song.txt
+@@ -8,15 +8,7 @@ chorus-2.txt
+ 
+ verse-3.txt
+ 
+-[Chorus 3]
+-So lemme show you something new
+-I need
+-A little revolution
+-This could be
+-Yeah, like a revelation
+-Make you see
+-That change is overdue
+-Lemme show you something new
++chorus-3.txt
+ 
+ [Chorus 4]
+ So lemme show you something new
+
+commit 029904a56af02d336d76b8ad1dda133b6daf1d65
+Author: Eduardo <efacal@amazon.com>
+Date:   Mon Oct 20 15:33:37 2025 +0200
+
+    Separate Verse 3
+
+diff --git a/song.txt b/song.txt
+index 3a83586..28b4a5b 100644
+--- a/song.txt
++++ b/song.txt
+@@ -6,17 +6,7 @@ verse-2.txt
+ 
+ chorus-2.txt
+ 
+-[Verse 3]
+-Yeah, c'mon
+-You strike the match, ignite the room
+-Let's turn up the sound to something new
+-Breathe in the fire, then breathe it out
+-Sing it back
+-Ba-da-ba-ba-da-da, yeah
+-We strike the match, ignite the room
+-Let's turn up the sound to something new
+-Breathe in the fire, then breathe it out
+-Sing it back
++verse-3.txt
+ 
+ [Chorus 3]
+ So lemme show you something new
+
+commit 2a67a093d28c7ea364450504208a58f537bd6757
+Author: Eduardo <efacal@amazon.com>
+Date:   Mon Oct 20 15:32:14 2025 +0200
+
+    Separate Chorus 2
+
+diff --git a/song.txt b/song.txt
+index 70df781..3a83586 100644
+--- a/song.txt
++++ b/song.txt
+@@ -4,15 +4,7 @@ chorus-1.txt
+ 
+ verse-2.txt
+ 
+-[Chorus 2]
+-So lemme show you somehing new
+-I need
+-A little revolution
+-This could be
+-Yeah, like a revelation
+-Make you see
+-That a change is overdue
+-Lemme show you something new
++chorus-2.txt
+ 
+ [Verse 3]
+ Yeah, c'mon
+
+commit f44585e430f52d832e051b21a925490e8faac536
+Author: Eduardo <efacal@amazon.com>
+Date:   Mon Oct 20 15:31:02 2025 +0200
+
+    Separate Chorus 1
+
+diff --git a/song.txt b/song.txt
+index 5733479..70df781 100644
+--- a/song.txt
++++ b/song.txt
+@@ -1,14 +1,6 @@
+ verse-1.txt
+ 
+-[Chorus 1]
+-So let me show you something new
+-I need
+-A little revolution
+-This could be
+-Like a revelation
+-Make you see
+-That a change is overdue
+-Let me show you something new
++chorus-1.txt
+ 
+ verse-2.txt
+ 
+
+commit dd72c554cb486dbf8d99172a33c067f37fe5982b
+Author: Eduardo <efacal@amazon.com>
+Date:   Mon Oct 20 15:29:36 2025 +0200
+
+    Separate Verse 2
+
+diff --git a/song.txt b/song.txt
+index 321ba14..5733479 100644
+--- a/song.txt
++++ b/song.txt
+@@ -10,21 +10,7 @@ Make you see
+ That a change is overdue
+ Let me show you something new
+ 
+-[Verse 2]
+-Let me show something
+-Let me show you something
+-I think it, I say it
+-I fight it, embrace it
+-And break my back so I don't let you down
+-I'm restless and twisted
+-Strung out, addicted
+-Chasing after picture-perfect sound
+-Whoo, yeah, and if there's one thing in my life
+-That I've been fighting day and night
+-Well, it's my fear of flying standby
+-Oh, yeah, I feel I've opened up my eyes
+-I shook that nightmare from my mind
+-I check the clock, and now it's my time
++verse-2.txt
+ 
+ [Chorus 2]
+ So lemme show you somehing new
+
+commit 0a53ea2af58169f28a9a0ad4fe71071fdec1ce5c
+Author: Eduardo <efacal@amazon.com>
+Date:   Mon Oct 20 15:27:55 2025 +0200
+
+    Separate Verse 1
+
+diff --git a/song.txt b/song.txt
+index 6d32282..321ba14 100644
+--- a/song.txt
++++ b/song.txt
+@@ -1,15 +1,4 @@
+-[Verse 1]
+-Well, I've been stuck in my head wondering
+-What's it gonna take to break the mold
+-Searching for something
+-Like fire, like lightning
+-I used to think was uncontainable
+-Hey, and if there's one thing in my life
+-That I've been fighting day and night
+-Well, it's the fear of changing nothing
+-So when I open up my eyes
+-And shake that worry from my mind
+-I check the clock, and it's still running
++verse-1.txt
+ 
+ [Chorus 1]
+ So let me show you something new
+
+commit c3af8036d6a7af4cba05c9f8cefdb27573a8a9d1
+Author: Eduardo <efacal@amazon.com>
+Date:   Mon Oct 20 15:19:50 2025 +0200
+
+    Added separation in lyrics to song.txt
+
+diff --git a/song.txt b/song.txt
+index 18a28fa..6d32282 100644
+--- a/song.txt
++++ b/song.txt
+@@ -1,3 +1,4 @@
++[Verse 1]
+ Well, I've been stuck in my head wondering
+ What's it gonna take to break the mold
+ Searching for something
+@@ -9,6 +10,8 @@ Well, it's the fear of changing nothing
+ So when I open up my eyes
+ And shake that worry from my mind
+ I check the clock, and it's still running
++
++[Chorus 1]
+ So let me show you something new
+ I need
+ A little revolution
+@@ -17,6 +20,8 @@ Like a revelation
+ Make you see
+ That a change is overdue
+ Let me show you something new
++
++[Verse 2]
+ Let me show something
+ Let me show you something
+ I think it, I say it
+@@ -31,6 +36,8 @@ Well, it's my fear of flying standby
+ Oh, yeah, I feel I've opened up my eyes
+ I shook that nightmare from my mind
+ I check the clock, and now it's my time
++
++[Chorus 2]
+ So lemme show you somehing new
+ I need
+ A little revolution
+@@ -39,6 +46,8 @@ Yeah, like a revelation
+ Make you see
+ That a change is overdue
+ Lemme show you something new
++
++[Verse 3]
+ Yeah, c'mon
+ You strike the match, ignite the room
+ Let's turn up the sound to something new
+@@ -49,6 +58,8 @@ We strike the match, ignite the room
+ Let's turn up the sound to something new
+ Breathe in the fire, then breathe it out
+ Sing it back
++
++[Chorus 3]
+ So lemme show you something new
+ I need
+ A little revolution
+@@ -57,6 +68,8 @@ Yeah, like a revelation
+ Make you see
+ That change is overdue
+ Lemme show you something new
++
++[Chorus 4]
+ So lemme show you something new
+ I need
+ A little revolution
+
+commit 6c5ff866d99c2d69ca5480c3dbd9b67e959916c5
+Author: Eduardo <efacal@amazon.com>
+Date:   Mon Oct 20 15:12:02 2025 +0200
+
+    Changed lyrics to song.txt
+
+diff --git a/song.txt b/song.txt
+index eed0caf..18a28fa 100644
+--- a/song.txt
++++ b/song.txt
+@@ -1,4 +1,3 @@
+-Ba-da-ba-ba-da-da
+ Well, I've been stuck in my head wondering
+ What's it gonna take to break the mold
+ Searching for something
+@@ -7,8 +6,6 @@ I used to think was uncontainable
+ Hey, and if there's one thing in my life
+ That I've been fighting day and night
+ Well, it's the fear of changing nothing
+-Ba-da-ba-ba-da-da
+-Oh, yeah
+ So when I open up my eyes
+ And shake that worry from my mind
+ I check the clock, and it's still running
+@@ -17,10 +14,9 @@ I need
+ A little revolution
+ This could be
+ Like a revelation
+-Make you see, uh
++Make you see
+ That a change is overdue
+ Let me show you something new
+-Ba-da-ba-ba-da-da
+ Let me show something
+ Let me show you something
+ I think it, I say it
+@@ -29,7 +25,6 @@ And break my back so I don't let you down
+ I'm restless and twisted
+ Strung out, addicted
+ Chasing after picture-perfect sound
+-Ba-da-ba-ba-da-da
+ Whoo, yeah, and if there's one thing in my life
+ That I've been fighting day and night
+ Well, it's my fear of flying standby
+@@ -41,10 +36,9 @@ I need
+ A little revolution
+ This could be
+ Yeah, like a revelation
+-Make you see, whoo
++Make you see
+ That a change is overdue
+ Lemme show you something new
+-Ba-da-ba-ba-da-da
+ Yeah, c'mon
+ You strike the match, ignite the room
+ Let's turn up the sound to something new
+@@ -55,13 +49,12 @@ We strike the match, ignite the room
+ Let's turn up the sound to something new
+ Breathe in the fire, then breathe it out
+ Sing it back
+-Ba-da-ba-ba-da-da
+ So lemme show you something new
+ I need
+ A little revolution
+ This could be
+ Yeah, like a revelation
+-Make you see, whoo
++Make you see
+ That change is overdue
+ Lemme show you something new
+ So lemme show you something new
+@@ -69,8 +62,6 @@ I need
+ A little revolution
+ This could be
+ Yeah, like a revelation
+-Make you see, whoo
++Make you see
+ That a change is overdue
+-Let me show you something new
+-Ba-da-ba-ba-da-da
+-Yeah
+\ No newline at end of file
++Let me show you something new
+\ No newline at end of file
+
+commit 84edeb26a661efc23d6e68cde157960b26bbffb4
+Author: Eduardo <efacal@amazon.com>
+Date:   Mon Oct 20 14:29:34 2025 +0200
+
+    Added lyrics to song.txt
+
+diff --git a/song.txt b/song.txt
+index e69de29..eed0caf 100644
+--- a/song.txt
++++ b/song.txt
+@@ -0,0 +1,76 @@
++Ba-da-ba-ba-da-da
++Well, I've been stuck in my head wondering
++What's it gonna take to break the mold
++Searching for something
++Like fire, like lightning
++I used to think was uncontainable
++Hey, and if there's one thing in my life
++That I've been fighting day and night
++Well, it's the fear of changing nothing
++Ba-da-ba-ba-da-da
++Oh, yeah
++So when I open up my eyes
++And shake that worry from my mind
++I check the clock, and it's still running
++So let me show you something new
++I need
++A little revolution
++This could be
++Like a revelation
++Make you see, uh
++That a change is overdue
++Let me show you something new
++Ba-da-ba-ba-da-da
++Let me show something
++Let me show you something
++I think it, I say it
++I fight it, embrace it
++And break my back so I don't let you down
++I'm restless and twisted
++Strung out, addicted
++Chasing after picture-perfect sound
++Ba-da-ba-ba-da-da
++Whoo, yeah, and if there's one thing in my life
++That I've been fighting day and night
++Well, it's my fear of flying standby
++Oh, yeah, I feel I've opened up my eyes
++I shook that nightmare from my mind
++I check the clock, and now it's my time
++So lemme show you somehing new
++I need
++A little revolution
++This could be
++Yeah, like a revelation
++Make you see, whoo
++That a change is overdue
++Lemme show you something new
++Ba-da-ba-ba-da-da
++Yeah, c'mon
++You strike the match, ignite the room
++Let's turn up the sound to something new
++Breathe in the fire, then breathe it out
++Sing it back
++Ba-da-ba-ba-da-da, yeah
++We strike the match, ignite the room
++Let's turn up the sound to something new
++Breathe in the fire, then breathe it out
++Sing it back
++Ba-da-ba-ba-da-da
++So lemme show you something new
++I need
++A little revolution
++This could be
++Yeah, like a revelation
++Make you see, whoo
++That change is overdue
++Lemme show you something new
++So lemme show you something new
++I need
++A little revolution
++This could be
++Yeah, like a revelation
++Make you see, whoo
++That a change is overdue
++Let me show you something new
++Ba-da-ba-ba-da-da
++Yeah
+\ No newline at end of file
+
+commit 48a1a45f8c4c14981be59e325ce2ef3076629de8
+Author: Eduardo <efacal@amazon.com>
+Date:   Mon Oct 20 14:27:11 2025 +0200
+
+    Create song.txt file
+
+diff --git a/song.txt b/song.txt
+new file mode 100644
+index 0000000..e69de29
+commit 0a53ea2af58169f28a9a0ad4fe71071fdec1ce5c
+Author: Eduardo <efacal@amazon.com>
+Date:   Mon Oct 20 15:27:55 2025 +0200
+
+    Separate Verse 1
+
+diff --git a/verse-1.txt b/verse-1.txt
+new file mode 100644
+index 0000000..352e631
+--- /dev/null
++++ b/verse-1.txt
+@@ -0,0 +1,12 @@
++[Verse 1]
++Well, I've been stuck in my head wondering
++What's it gonna take to break the mold
++Searching for something
++Like fire, like lightning
++I used to think was uncontainable
++Hey, and if there's one thing in my life
++That I've been fighting day and night
++Well, it's the fear of changing nothing
++So when I open up my eyes
++And shake that worry from my mind
++I check the clock, and it's still running
+\ No newline at end of file
+commit dd72c554cb486dbf8d99172a33c067f37fe5982b
+Author: Eduardo <efacal@amazon.com>
+Date:   Mon Oct 20 15:29:36 2025 +0200
+
+    Separate Verse 2
+
+diff --git a/verse-2.txt b/verse-2.txt
+new file mode 100644
+index 0000000..19432ef
+--- /dev/null
++++ b/verse-2.txt
+@@ -0,0 +1,15 @@
++[Verse 2]
++Let me show something
++Let me show you something
++I think it, I say it
++I fight it, embrace it
++And break my back so I don't let you down
++I'm restless and twisted
++Strung out, addicted
++Chasing after picture-perfect sound
++Whoo, yeah, and if there's one thing in my life
++That I've been fighting day and night
++Well, it's my fear of flying standby
++Oh, yeah, I feel I've opened up my eyes
++I shook that nightmare from my mind
++I check the clock, and now it's my time
+\ No newline at end of file
+commit 029904a56af02d336d76b8ad1dda133b6daf1d65
+Author: Eduardo <efacal@amazon.com>
+Date:   Mon Oct 20 15:33:37 2025 +0200
+
+    Separate Verse 3
+
+diff --git a/verse-3.txt b/verse-3.txt
+new file mode 100644
+index 0000000..c71d377
+--- /dev/null
++++ b/verse-3.txt
+@@ -0,0 +1,11 @@
++[Verse 3]
++Yeah, c'mon
++You strike the match, ignite the room
++Let's turn up the sound to something new
++Breathe in the fire, then breathe it out
++Sing it back
++Ba-da-ba-ba-da-da, yeah
++We strike the match, ignite the room
++Let's turn up the sound to something new
++Breathe in the fire, then breathe it out
++Sing it back
+\ No newline at end of file
+commit 8e2af8e06cb9b99a37c27be703d96a148d1e4561
+Author: Eduardo <efacal@amazon.com>
+Date:   Mon Oct 20 15:41:34 2025 +0200
+
+    Revert "Removed 1 line from chorus-1.txt"
+    
+    This reverts commit 6b52d962a4072a6b497fb79dc92f3d46f0e8a81b.
+
+diff --git a/chorus-1.txt b/chorus-1.txt
+index 4ce440a..bcf1164 100644
+--- a/chorus-1.txt
++++ b/chorus-1.txt
+@@ -1,6 +1,7 @@
+ [Chorus 1]
+ So let me show you something new
+ I need
++A little revolution
+ This could be
+ Like a revelation
+ Make you see
+
+commit 6b52d962a4072a6b497fb79dc92f3d46f0e8a81b
+Author: Eduardo <efacal@amazon.com>
+Date:   Mon Oct 20 15:39:32 2025 +0200
+
+    Removed 1 line from chorus-1.txt
+
+diff --git a/chorus-1.txt b/chorus-1.txt
+index bcf1164..4ce440a 100644
+--- a/chorus-1.txt
++++ b/chorus-1.txt
+@@ -1,7 +1,6 @@
+ [Chorus 1]
+ So let me show you something new
+ I need
+-A little revolution
+ This could be
+ Like a revelation
+ Make you see
+
+commit f44585e430f52d832e051b21a925490e8faac536
+Author: Eduardo <efacal@amazon.com>
+Date:   Mon Oct 20 15:31:02 2025 +0200
+
+    Separate Chorus 1
+
+diff --git a/chorus-1.txt b/chorus-1.txt
+new file mode 100644
+index 0000000..bcf1164
+--- /dev/null
++++ b/chorus-1.txt
+@@ -0,0 +1,9 @@
++[Chorus 1]
++So let me show you something new
++I need
++A little revolution
++This could be
++Like a revelation
++Make you see
++That a change is overdue
++Let me show you something new
+\ No newline at end of file
+commit c471cdeeef00ce849afdf62f4faad09afff29138
+Author: Eduardo <efacal@amazon.com>
+Date:   Mon Oct 20 15:57:33 2025 +0200
+
+    Remove duplicate chorus files and update song.txt
+
+commit 8e2af8e06cb9b99a37c27be703d96a148d1e4561
+Author: Eduardo <efacal@amazon.com>
+Date:   Mon Oct 20 15:41:34 2025 +0200
+
+    Revert "Removed 1 line from chorus-1.txt"
+    
+    This reverts commit 6b52d962a4072a6b497fb79dc92f3d46f0e8a81b.
+
+commit 6b52d962a4072a6b497fb79dc92f3d46f0e8a81b
+Author: Eduardo <efacal@amazon.com>
+Date:   Mon Oct 20 15:39:32 2025 +0200
+
+    Removed 1 line from chorus-1.txt
+
+commit 79c1b2381a68070807696a7ffc78a9755ef0f947
+Author: Eduardo <efacal@amazon.com>
+Date:   Mon Oct 20 15:36:18 2025 +0200
+
+    Separate Chorus 4
+
+commit c293be76a02325c0d8f5e5084024624200528c60
+Author: Eduardo <efacal@amazon.com>
+Date:   Mon Oct 20 15:34:56 2025 +0200
+
+    Separate Chorus 3
+
+commit 029904a56af02d336d76b8ad1dda133b6daf1d65
+Author: Eduardo <efacal@amazon.com>
+Date:   Mon Oct 20 15:33:37 2025 +0200
+
+    Separate Verse 3
+
+commit 2a67a093d28c7ea364450504208a58f537bd6757
+Author: Eduardo <efacal@amazon.com>
+Date:   Mon Oct 20 15:32:14 2025 +0200
+
+    Separate Chorus 2
+
+commit f44585e430f52d832e051b21a925490e8faac536
+Author: Eduardo <efacal@amazon.com>
+Date:   Mon Oct 20 15:31:02 2025 +0200
+
+    Separate Chorus 1
+
+commit dd72c554cb486dbf8d99172a33c067f37fe5982b
+Author: Eduardo <efacal@amazon.com>
+Date:   Mon Oct 20 15:29:36 2025 +0200
+
+    Separate Verse 2
+
+commit 0a53ea2af58169f28a9a0ad4fe71071fdec1ce5c
+Author: Eduardo <efacal@amazon.com>
+Date:   Mon Oct 20 15:27:55 2025 +0200
+
+    Separate Verse 1
+
+commit c3af8036d6a7af4cba05c9f8cefdb27573a8a9d1
+Author: Eduardo <efacal@amazon.com>
+Date:   Mon Oct 20 15:19:50 2025 +0200
+
+    Added separation in lyrics to song.txt
+
+commit 6c5ff866d99c2d69ca5480c3dbd9b67e959916c5
+Author: Eduardo <efacal@amazon.com>
+Date:   Mon Oct 20 15:12:02 2025 +0200
+
+    Changed lyrics to song.txt
+
+commit 84edeb26a661efc23d6e68cde157960b26bbffb4
+Author: Eduardo <efacal@amazon.com>
+Date:   Mon Oct 20 14:29:34 2025 +0200
+
+    Added lyrics to song.txt
+
+commit 48a1a45f8c4c14981be59e325ce2ef3076629de8
+Author: Eduardo <efacal@amazon.com>
+Date:   Mon Oct 20 14:27:11 2025 +0200
+
+    Create song.txt file
